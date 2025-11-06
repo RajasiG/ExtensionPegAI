@@ -57,7 +57,8 @@
         "watch:labextension": "jupyter labextension watch ."
     },
     "dependencies": {
-        "@jupyterlab/application": "^4.0.0",
+        "@jupyterlab/application": "^4.4.10",
+        "@jupyterlab/apputils": "^4.5.10",
         "@jupyterlab/settingregistry": "^4.0.0"
     },
     "devDependencies": {
